@@ -1,0 +1,40 @@
+.search {
+    width: 30%;
+    min-width: 180px;
+    height: 36px;
+    border: 2px solid #285E9A;
+    outline: none;
+    border-radius: 10px;
+    background-color: #FFF;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row; 
+    /* margin-right: 15px; */
+    margin: 5px 0;
+}
+
+.search-icon {
+    width: 16px;
+    height: 16px;
+    margin-left: 16px;
+    margin-right: 8px;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    /* background-color: #FFF; */
+    color: #141414;
+    font-family: 'Nunito Sans';
+    font-size: 14px;
+    width: 80%;
+    height: 32px;
+}
+
+.search-input::placeholder {
+    color: #979797;
+    font-family: 'Nunito Sans';
+    font-size: 14px;
+}
+
